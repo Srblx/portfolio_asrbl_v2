@@ -20,13 +20,30 @@ export function ProjectPreview({ project }: { project: Project }) {
           style={{ objectPosition: project.imagePosition ?? 'center' }}
         />
       ) : (
-        <div className="project-flow">
-          <span>Telegram</span>
-          <ArrowRight />
-          <span>{fr ? 'Stratégie' : 'Strategy'}</span>
-          <ArrowRight />
-          <span>{fr ? 'Exécution' : 'Execution'}</span>
-        </div>
+        <ol className="project-flow">
+          {(fr
+            ? [
+                ['Telegram', 'Réception du signal'],
+                ['Interprétation', 'Lecture du message'],
+                ['Stratégie', 'Application des règles'],
+                ['Exécution', 'Action prévue'],
+              ]
+            : [
+                ['Telegram', 'Receive signal'],
+                ['Interpretation', 'Read message'],
+                ['Strategy', 'Apply rules'],
+                ['Execution', 'Run planned action'],
+              ]
+          ).map(([title, detail], index) => (
+            <li key={title}>
+              {index > 0 && <ArrowRight />}
+              <div>
+                <strong>{title}</strong>
+                <span>{detail}</span>
+              </div>
+            </li>
+          ))}
+        </ol>
       )}
     </figure>
   )

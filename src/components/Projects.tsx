@@ -42,7 +42,7 @@ export function Projects({ config }: { config: PortfolioConfig }) {
                 </span>
                 <span>{project.year}</span>
               </div>
-              <div className="cinema-screen" aria-hidden="true">
+              <div className="cinema-screen" aria-hidden={project.image ? true : undefined}>
                 <ProjectPreview project={project} />
               </div>
               <div className="cinema-caption">

@@ -188,23 +188,37 @@ html[data-motion='on'] .project-live .project-preview {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 10px;
+  gap: 8px;
+  margin: 0;
+  padding: 16px;
+  list-style: none;
   background-image:
     linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
   background-size: 32px 32px;
-  background-position: center center;
+  background-position: center;
 }
-.project-flow span {
-  padding: 12px;
+.project-flow li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.project-flow li > div {
+  display: grid;
+  gap: 3px;
+  padding: clamp(6px, 1vw, 14px);
   border: 1px solid var(--line-strong);
   background: var(--surface-strong);
-  font: 13px monospace;
+  font: clamp(11px, 1.15vw, 15px)/1.35 monospace;
 }
-.project-flow span:nth-child(3) {
+.project-flow li:nth-child(3) > div {
   border-color: var(--ink-accent);
-  color: var(--ink-accent);
+}
+.project-flow span {
+  color: var(--muted);
 }
 .project-flow svg {
+  flex: none;
   color: var(--teal);
 }
 [role='dialog'] .project-preview {
@@ -218,15 +232,6 @@ html[data-motion='on'] .project-live .project-preview {
 [role='dialog'] .project-flow {
   position: static;
   min-height: 200px;
-}
-@media (max-width: 1000px) {
-  .project-flow {
-    gap: 6px;
-  }
-  .project-flow span {
-    font-size: 12px;
-    padding: 8px;
-  }
 }
 @media (max-width: 900px) {
   .project-live {
@@ -262,17 +267,6 @@ html[data-motion='on'] .project-live .project-preview {
   }
 }
 @media (max-width: 550px) {
-  .project-flow {
-    flex-direction: column;
-    position: relative;
-    padding: 14px;
-  }
-  .project-live .project-preview:has(.project-flow) {
-    aspect-ratio: auto;
-  }
-  .project-flow svg {
-    transform: rotate(90deg);
-  }
   .project-kind {
     letter-spacing: 0.025em;
   }
@@ -388,19 +382,30 @@ html[data-motion='on'] .project-live .project-preview {
   .cinema-screen .project-preview {
     min-height: 40svh;
   }
-  .cinema-screen .project-flow {
-    flex-direction: row;
-    position: absolute;
-    padding: 0;
+  .project-preview:has(.project-flow) {
+    min-height: 250px;
+  }
+  .cinema-screen .project-preview:has(.project-flow) {
+    min-height: max(250px, 40svh);
+  }
+  .project-flow {
+    flex-direction: column;
     gap: 3px;
+    padding: 8px;
   }
-  .cinema-screen .project-flow span {
-    font-size: 10px;
-    padding: 4px;
+  .project-flow li {
+    flex-direction: column;
+    gap: 3px;
+    width: min(100%, 210px);
   }
-  .cinema-screen .project-flow svg {
-    transform: none;
-    width: 14px;
+  .project-flow li > div {
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+  }
+  .project-flow svg {
+    transform: rotate(90deg);
+    height: 12px;
   }
   .cinema-frame::after {
     background: linear-gradient(transparent 38%, #100917 74%);
