@@ -1,5 +1,6 @@
 #projets {
   --index-type: 12px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+  padding-top: clamp(60px, 8vw, 108px);
   padding-bottom: clamp(60px, 8vw, 108px);
 }
 .projects-heading {

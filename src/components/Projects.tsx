@@ -26,7 +26,7 @@ export function Projects({ config }: { config: PortfolioConfig }) {
       <Box component="section" id="projets" sx={ui.sectionShell} data-diagnostic={t('diagnosticProjects')}>
         <Box className="projects-heading">
           <Box component="span" sx={ui.eyebrow}>
-            02 / Cinematic Scroll
+            02 / {t('projects')}
           </Box>
           <Box component="h2" sx={ui.sectionTitle}>
             {t('selectedWork')}
