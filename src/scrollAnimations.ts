@@ -11,13 +11,13 @@ export function animate() {
 
         gsap
           .timeline({
-            scrollTrigger: { trigger: row, start: 'top 82%', once: true },
+            scrollTrigger: { trigger: row, start: 'top 85%', once: true },
             defaults: { ease: 'power3.out' },
           })
-          .from(line, { scaleX: 0, duration: 0.85 })
-          .from(period, { x: -18, duration: 0.55 }, '-=0.65')
-          .from(pieces, { y: 20, stagger: 0.09, duration: 0.6 }, '-=0.55')
-          .from(highlights, { x: 14, stagger: 0.08, duration: 0.42 }, '-=0.35')
+          .from(line, { scaleX: 0, duration: 0.9 })
+          .from(period, { autoAlpha: 0, y: 12, duration: 0.55 }, '-=0.75')
+          .from(pieces, { autoAlpha: 0, y: 22, stagger: 0.1, duration: 0.7 }, '-=0.5')
+          .from(highlights, { autoAlpha: 0, y: 12, stagger: 0.07, duration: 0.5 }, '-=0.35')
       })
 
       gsap.fromTo(
