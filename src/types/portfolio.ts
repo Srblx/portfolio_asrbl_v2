@@ -23,6 +23,7 @@ export type Project = {
   productUrl?: string
   sourceUrl?: string
   image?: string
+  imageSmall?: string
   imageWidth?: number
   imageHeight?: number
   imagePosition?: string

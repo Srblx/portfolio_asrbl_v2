@@ -55,7 +55,7 @@ Le bouton DIAG et la signature ASRBL de la première section activent le quadril
 
 ## Reproduire le rapport Lighthouse
 
-Le lien Lighthouse mène à `/audit/index.html`. Les trois rapports JSON complets sont téléchargeables séparément. La synthèse reprend le passage médian en performance sur le serveur de prévisualisation local. Ces résultats ne prédisent pas le score public.
+Le lien Lighthouse ouvre PageSpeed Insights pour tester le site public. Les rapports locaux sont enregistrés dans `audit/`, hors du site déployé. La synthèse reprend le passage médian en performance sur le serveur de prévisualisation local. Ces résultats ne prédisent pas le score public.
 
 Avec le serveur de prévisualisation ouvert et Chrome ou Chromium installé, lancer dans un autre terminal depuis le projet les commandes ci-dessous. Le script de synthèse reprend les valeurs et réglages du JSON. Vérifier ce fichier avant de le publier, surtout pour un test sur une URL privée.
 

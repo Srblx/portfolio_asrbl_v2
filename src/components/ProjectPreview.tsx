@@ -10,6 +10,8 @@ export function ProjectPreview({ project }: { project: Project }) {
       {project.image ? (
         <img
           src={project.image}
+          srcSet={project.imageSmall ? `${project.imageSmall} 800w, ${project.image} 1600w` : undefined}
+          sizes="auto, 100vw"
           width={project.imageWidth}
           height={project.imageHeight}
           decoding="async"

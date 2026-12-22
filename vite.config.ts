@@ -17,8 +17,7 @@ function previewCacheHeaders(): Plugin {
     configurePreviewServer(server) {
       server.middlewares.use((request, response, next) => {
         const pathname = new URL(request.originalUrl ?? '/', 'http://localhost').pathname
-        if (pathname === '/audit/' || pathname === '/audit') request.url = '/audit/index.html'
-        else if (pathname !== '/' && !existsSync('dist' + pathname)) {
+        if (pathname !== '/' && !existsSync('dist' + pathname)) {
           response.statusCode = 404
           response.setHeader('Content-Type', 'text/html; charset=utf-8')
           response.end(readFileSync('dist/404.html'))

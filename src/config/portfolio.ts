@@ -2,6 +2,9 @@ import type { PortfolioConfig } from '../types/portfolio'
 import almaImage from '../assets/projects/alma.webp'
 import asrblImage from '../assets/projects/asrbl.webp'
 import oreusImage from '../assets/projects/oreus.webp'
+import almaSmall from '../assets/projects/alma-800.jpg'
+import asrblSmall from '../assets/projects/asrbl-800.jpg'
+import oreusSmall from '../assets/projects/oreus-800.jpg'
 
 /**
  * ============================================================
@@ -144,6 +147,7 @@ export const portfolio: PortfolioConfig = {
       liveUrl: 'https://oreus.ai',
       productUrl: 'https://app.oreus.ai',
       image: oreusImage,
+      imageSmall: oreusSmall,
       imageWidth: 1600,
       imageHeight: 970,
       windowAspectRatio: '1.45',
@@ -170,6 +174,7 @@ export const portfolio: PortfolioConfig = {
       tags: ['Astro', 'React', 'MUI', 'Accessibilité', 'Écoconception'],
       liveUrl: 'https://almatherav3-eta.vercel.app/',
       image: almaImage,
+      imageSmall: almaSmall,
       imageWidth: 1600,
       imageHeight: 870,
       imageFit: 'cover',
@@ -198,6 +203,7 @@ export const portfolio: PortfolioConfig = {
       liveUrl: 'https://asrbl.vercel.app',
       liveLabel: 'Visiter le site',
       image: asrblImage,
+      imageSmall: asrblSmall,
       imageWidth: 1600,
       imageHeight: 884,
       imagePosition: 'right center',

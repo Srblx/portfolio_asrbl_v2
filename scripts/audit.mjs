@@ -15,7 +15,7 @@ const links = runs
   .map((run, i) => {
     run.name = run === selected ? 'lighthouse.json' : 'passage-' + (i + 1) + '.json'
     return (
-      '<a download href="/audit/' +
+      '<a download href="' +
       run.name +
       '">Passage ' +
       (i + 1) +
@@ -73,6 +73,6 @@ Réseau ${mode === 'simulate' ? 'simulé' : '(' + esc(mode) + ')'} · latence al
 ${warning}
 <nav>${links}<a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fportfolioasrbl.vercel.app%2F">Retester le site public ↗</a></nav>
 </main></body></html>`
-mkdirSync('public/audit', { recursive: true })
-writeFileSync('public/audit/index.html', html)
-for (const run of runs) writeFileSync('public/audit/' + run.name, run.json)
+mkdirSync('audit', { recursive: true })
+writeFileSync('audit/index.html', html)
+for (const run of runs) writeFileSync('audit/' + run.name, run.json)

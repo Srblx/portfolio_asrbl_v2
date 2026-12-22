@@ -103,7 +103,7 @@ export function Hero({ config, motion, diagnosticMode, onToggleDiagnostic }: Her
           </Box>
         ))}
         <Link
-          href="/audit/index.html"
+          href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fportfolioasrbl.vercel.app%2F"
           sx={[
             ui.stat,
             {
@@ -117,7 +117,7 @@ export function Hero({ config, motion, diagnosticMode, onToggleDiagnostic }: Her
             Lighthouse <ArrowUpRight />
           </Box>
           <Box component="span" sx={ui.statLabel}>
-            {fr ? 'Score et conditions de test' : 'Score and test settings'}
+            {fr ? 'Tester le site public' : 'Test the public site'}
           </Box>
         </Link>
       </Box>

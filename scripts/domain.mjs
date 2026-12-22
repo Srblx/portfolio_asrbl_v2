@@ -12,7 +12,7 @@ if (root) {
     !/^[-a-z0-9.]+$/.test(url.hostname)
   )
     throw Error('SITE_URL doit être une origine HTTPS sans chemin')
-  for (const name of ['index.html', 'sitemap.xml', 'robots.txt', 'audit/index.html']) {
+  for (const name of ['index.html', 'sitemap.xml', 'robots.txt']) {
     const file = 'dist/' + name
     const data = readFileSync(file, 'utf8')
       .replaceAll('https://portfolioasrbl.vercel.app', url.origin)

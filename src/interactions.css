@@ -96,3 +96,7 @@ html[data-eco='on'] header {
     overflow-wrap: anywhere;
   }
 }
+
+[data-visible='false'] [data-skills] {
+  animation-play-state: paused;
+}

@@ -59,7 +59,7 @@ export function CommandPalette({ config, onClose, copy, toggleTheme, diagnose, p
           : 'Disable motion',
       run: prefs.toggleStill,
     },
-    { label: 'Lighthouse', run: () => navigate('/audit/index.html') },
+    { label: 'Lighthouse', run: () => navigate('https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fportfolioasrbl.vercel.app%2F') },
     { label: t('backTop'), run: () => navigate('#top') },
     ...(config.identity.storyUrl
       ? [
