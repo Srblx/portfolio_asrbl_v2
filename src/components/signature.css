@@ -1,0 +1,66 @@
+.signature {
+  position: relative;
+  display: block;
+  appearance: none;
+  isolation: isolate;
+  background: none;
+  padding: 0;
+  width: 100%;
+  border: none;
+  cursor: pointer;
+  color: var(--muted);
+}
+.signature::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    linear-gradient(to right, var(--line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--line) 1px, transparent 1px);
+  background-position: center;
+  background-size: 32px 32px;
+  opacity: 0.46;
+  mask-image: radial-gradient(ellipse at center, black 30%, transparent 73%);
+}
+.signature > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.signature-plane {
+  transition: transform 0.32s ease-out;
+}
+.signature:focus-visible,
+.signature[aria-pressed='true'] {
+  --shift-x: 47px;
+  --shift-y: 47px;
+}
+.signature-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font:
+    12px ui-monospace,
+    monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.signature-label svg {
+  color: var(--teal);
+}
+.signature:is(:hover, :focus-visible) .signature-label {
+  color: var(--teal);
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+html[data-motion='off'] .signature {
+  --shift-x: 36px !important;
+  --shift-y: 36px !important;
+}
+@media (max-width: 900px) {
+  .signature {
+    max-width: 380px;
+    margin-inline: auto;
+  }
+}

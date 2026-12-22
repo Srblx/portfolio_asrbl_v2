@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' ws: wss:; form-action 'self'"
+    />
+    <link rel="preload" href="/src/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <style>
+      @font-face {
+        font-family: 'Manrope';
+        font-style: normal;
+        font-weight: 400 700;
+        font-display: swap;
+        src: url('/src/assets/fonts/manrope-latin.woff2') format('woff2');
+      }
+
+      html,
+      body,
+      #root {
+        min-height: 100%;
+      }
+
+      html,
+      body {
+        margin: 0;
+        min-width: 320px;
+        background: #120C16;
+      }
+
+      @media (prefers-color-scheme: light) {
+        html,
+        body {
+          background: #F7F1F8;
+        }
+      }
+    </style>
+    <meta name="theme-color" content="#120C16" />
+    <meta name="description" content="Alexis Serbelloni, Tech Lead et Product Manager chez Dev-id à Marseille. Développement full stack, stratégie produit et expériences 3D." />
+    <meta name="author" content="Alexis Serbelloni" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://portfolioasrbl.vercel.app/" />
+    <link rel="icon" href="/mark.svg" type="image/svg+xml">
+    <meta property="og:image" content="https://portfolioasrbl.vercel.app/social/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Alexis Serbelloni, Tech Lead et Product Manager · ASRBL">
+    <meta name="twitter:image" content="https://portfolioasrbl.vercel.app/social/twitter.jpg">
+    <meta name="twitter:image:alt" content="Alexis Serbelloni, Tech Lead et Product Manager · ASRBL">
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:url" content="https://portfolioasrbl.vercel.app/" />
+    <meta property="og:site_name" content="Alexis Serbelloni" />
+    <meta property="og:title" content="Alexis Serbelloni — Tech Lead &amp; Product Manager" />
+    <meta property="og:description" content="Alexis Serbelloni, Tech Lead et Product Manager à Marseille. Découvrez mes projets web, IA et 3D, de l’architecture à la mise en production." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Alexis Serbelloni — Tech Lead &amp; Product Manager" />
+    <meta name="twitter:description" content="Alexis Serbelloni, Tech Lead et Product Manager à Marseille. Découvrez mes projets web, IA et 3D, de l’architecture à la mise en production." />
+    <script type="application/ld+json">
+      {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://portfolioasrbl.vercel.app/#alexis-serbelloni",
+      "name": "Alexis Serbelloni",
+      "url": "https://portfolioasrbl.vercel.app/",
+      "email": "mailto:Serbelloni.a@outlook.fr",
+      "jobTitle": "Tech Lead & Product Manager",
+      "knowsAbout": [
+        "React",
+        "TypeScript",
+        "Développement full stack",
+        "Gestion de produit",
+        "Interfaces web",
+        "Expériences 3D"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/alexis-srbl-dev/"
+      ],
+      "alternateName": "ASRBL",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Dev-id"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://portfolioasrbl.vercel.app/#website",
+      "url": "https://portfolioasrbl.vercel.app/",
+      "name": "Alexis Serbelloni — Portfolio",
+      "inLanguage": "fr-FR",
+      "publisher": {
+        "@id": "https://portfolioasrbl.vercel.app/#alexis-serbelloni"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://portfolioasrbl.vercel.app/#profile",
+      "url": "https://portfolioasrbl.vercel.app/",
+      "name": "Alexis Serbelloni · ASRBL",
+      "isPartOf": {
+        "@id": "https://portfolioasrbl.vercel.app/#website"
+      },
+      "mainEntity": {
+        "@id": "https://portfolioasrbl.vercel.app/#alexis-serbelloni"
+      }
+    }
+  ]
+}
+    </script>
+    <title>Alexis Serbelloni — Tech Lead &amp; Product Manager</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

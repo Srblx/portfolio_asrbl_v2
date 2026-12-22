@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>404 · Page introuvable — ASRBL</title>
+    <link rel="icon" href="/mark.svg" />
+    <style>
+      body {
+        background: #120c16;
+        color: #fbf6fc;
+        font: 18px/1.6 system-ui;
+        margin: 0;
+      }
+      main {
+        max-width: 1100px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        min-height: 90svh;
+        padding: 24px;
+      }
+      b {
+        color: #74e0b8;
+        font: 16px monospace;
+        letter-spacing: 0.08em;
+      }
+      h1 {
+        font-size: clamp(38px, 5vw, 70px);
+        line-height: 1.04;
+        letter-spacing: -0.06em;
+      }
+      a {
+        display: inline-block;
+        background: #74e0b8;
+        color: #190921;
+        padding: 14px 22px;
+        text-decoration: none;
+        border-radius: 10px;
+        font-weight: 600;
+      }
+      a:focus-visible {
+        outline: 3px solid white;
+        outline-offset: 6px;
+      }
+      aside {
+        display: grid;
+        place-items: center;
+        position: relative;
+        font-size: clamp(100px, 18vw, 220px);
+        letter-spacing: -0.08em;
+        font-weight: 700;
+        color: #d5a5ff;
+        background-image:
+          linear-gradient(#74e0b81a 1px, transparent 1px), linear-gradient(90deg, #74e0b81a 1px, transparent 1px);
+        background-size: 48px 48px;
+        -webkit-text-stroke: 2px #d5a5ff;
+        -webkit-text-fill-color: transparent;
+      }
+      aside::after {
+        position: absolute;
+        content: '';
+        inset: 50% 0 auto;
+        height: 1px;
+        background: #74e0b8;
+      }
+      @media (max-width: 720px) {
+        main {
+          grid-template-columns: 1fr;
+          gap: 24px;
+        }
+        aside {
+          grid-row: 1;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div>
+        <b>ASRBL &nbsp; / &nbsp; ERREUR 404</b>
+        <h1>Sortie de piste.</h1>
+        <p>Cette page est introuvable.</p>
+        <a href="/">← Revenir au portfolio</a>
+      </div>
+      <aside aria-hidden="true">404</aside>
+    </main>
+  </body>
+</html>
